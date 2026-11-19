@@ -1,0 +1,15 @@
+/* nordbriselabs – Design Tokens */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  --nbl-tiefsee: #0E2A47;
+  --nbl-brise: #138A86;
+  --nbl-gischt: #5FD3C9;
+  --nbl-schaum: #E8F4F3;
+  --nbl-nebel: #F3F6F8;
+  --nbl-text-muted: #4A5D6B;
+  --nbl-text-muted-dark: #9FB6C8;
+
+  --nbl-font-display: 'Space Grotesk', system-ui, sans-serif;
+  --nbl-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
