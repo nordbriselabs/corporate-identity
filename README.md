@@ -51,3 +51,17 @@ Als Tokens: `tokens/tokens.json` und `tokens/colors.css` (CSS-Variablen `--nbl-*
 - Flache Farbflächen, keine Verläufe, keine Emojis
 
 Slogan (Vorschlag): **„Software mit Rückenwind.“**
+
+## Produktmarken
+
+Produkte folgen dem Aufbau der Dachmarke: Bildmarke aus runden Strichen (Raster 120 × 120, Strichstärke 13) in Tiefsee plus einem Akzent in Brise bzw. Gischt, Wortmarke kleingeschrieben in Space Grotesk SemiBold. Gleiche Dateien je Marke wie oben (`lockup-*`, `mark-*`, `app-icon`). Die Wortmarken sind bereits in Pfade umgewandelt, es müssen keine Schriften installiert sein.
+
+### Heimro – `brands/heimro/`
+
+**Bildmarke „Dach über Welle“ `^~`**: Dach (Heim) über der Welle; die Tilde `~` ist wie bei `›~` das Home-Verzeichnis.
+
+### open-clubmanager – `brands/open-clubmanager/`
+
+**Bildmarke „Offener Kreis“**: Der Verein als Kreis mit einer Lücke, durch die ein neues Mitglied (Punkt) hinzukommt. Wortmarke: `open-` in JetBrains Mono Medium in der Akzentfarbe, `clubmanager` in Space Grotesk SemiBold.
+
+PNG-Vorschauen und Übersicht: `brands/previews/` (`overview.png`). Neu erzeugen: `python3 brands/generate.py brands <Pfad zu SpaceGrotesk-SemiBold.ttf>`.
